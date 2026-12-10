@@ -21,6 +21,18 @@ Click the status bar item `👁 CORE` to cycle to the next preset. Each preset i
 
 Bind any of these to keys via `keybindings.json`.
 
+## All commands
+
+- Focus Mode: Cycle Preset
+- Focus Mode: Switch Preset...
+- Focus Mode: Edit Presets
+- Focus Mode: Reset Presets to Defaults
+- Focus Mode: Hard Reset (nuke files.exclude)
+- Focus Mode: Create .focusmoderc.json
+- Focus Mode: Toggle in presets...
+- Focus Mode: Show Debug State
+- Focus Mode: Open .vscode/settings.json
+
 ## Mental model
 
 Only two presets are meant to be edited: **SETUP** (everyday — hide generated dirs, lockfiles, etc.) and **CORE** (deep focus — hide config files too). **ALL** is built in — it always shows everything and can't be edited.
